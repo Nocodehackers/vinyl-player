@@ -1,0 +1,84 @@
+.dropZone {
+  border: 1px dashed var(--gray-300);
+  border-radius: var(--radius-lg);
+  padding: 32px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--duration-normal) var(--ease-out);
+  background: var(--white);
+}
+
+.dropZone:hover {
+  border-color: var(--gray-400);
+  background: var(--gray-50);
+}
+
+.dropZone.dragging {
+  border-color: var(--black);
+  border-style: solid;
+  background: var(--gray-50);
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon {
+  margin-bottom: 4px;
+}
+
+.vinylIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background: var(--gray-900);
+  position: relative;
+  transition: transform var(--duration-slow) var(--ease-out);
+  box-shadow: var(--shadow-sm);
+}
+
+.dropZone:hover .vinylIcon {
+  transform: rotate(45deg);
+}
+
+.dropZone.dragging .vinylIcon {
+  transform: rotate(90deg);
+}
+
+.vinylHole {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-full);
+  background: var(--white);
+}
+
+.mainText {
+  font-size: 0.9375rem;
+  color: var(--gray-700);
+  font-weight: 500;
+}
+
+.subText {
+  font-size: 0.8125rem;
+  color: var(--gray-500);
+}
+
+.formats {
+  font-size: 0.6875rem;
+  color: var(--gray-400);
+  margin-top: 4px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 500;
+}

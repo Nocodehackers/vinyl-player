@@ -1,0 +1,114 @@
+.turntable {
+  perspective: 1000px;
+}
+
+.woodBase {
+  width: 400px;
+  height: 340px;
+  background: var(--white);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  position: relative;
+  box-shadow: var(--shadow-xl);
+  border: var(--border-subtle);
+}
+
+.woodBase::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.8) 0%,
+    rgba(255, 255, 255, 0) 50%
+  );
+  pointer-events: none;
+}
+
+.hinges {
+  display: none;
+}
+
+.hinge {
+  display: none;
+}
+
+.platterArea {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.platter {
+  width: 280px;
+  height: 280px;
+  border-radius: var(--radius-full);
+  background: var(--gray-50);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.04),
+    var(--shadow-sm);
+}
+
+.feltMat {
+  width: 268px;
+  height: 268px;
+  border-radius: var(--radius-full);
+  background: var(--gray-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.03);
+}
+
+.spindle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: var(--gray-300);
+  border-radius: var(--radius-full);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 15;
+  box-shadow: var(--shadow-xs);
+}
+
+.powerLight {
+  position: absolute;
+  bottom: 24px;
+  right: 28px;
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--gray-300);
+  transition: all var(--duration-slow) var(--ease-out);
+}
+
+.powerLight::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: var(--radius-full);
+  background: transparent;
+  transition: all var(--duration-slow) var(--ease-out);
+}
+
+.brandPlate {
+  position: absolute;
+  bottom: 20px;
+  left: 28px;
+}
+
+.brandPlate span {
+  font-size: 0.625rem;
+  font-weight: 500;
+  color: var(--gray-400);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
